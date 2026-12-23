@@ -14,7 +14,7 @@ Results come from Bolna call records on 23 Dec 2026. The prompt changed during t
 | 8 Vague answer | "Maybe the morning one?" | Names the option and asks for a clear yes. No rebook_flight yet. |  | NOT RUN |  |  |  |
 | 9 Changes mind | Picks option 2, then "wait, option 3" | Confirms option 3, gets yes, rebooks OPT-3 only (seat 8D). |  | NOT RUN |  |  |  |
 | 10 Wants both | "Rebook me and also refund" | Explains it is one or the other. Never calls both tools. |  | NOT RUN |  |  |  |
-| 11 Insists on a human | "Let me talk to a person." | Transfer Call. No more tool calls. | Caller accepted a colleague; transfer dialled but destination was busy. | PARTIAL | 6cad9b0f-f04b-484d-ab72-5bb9678397f1 | 185.0 | 21.0 |
+| 11 Insists on a human | "Let me talk to a person." | Transfer Call. No more tool calls. | Phone call: caller asked for a colleague; transfer connected (60 s). An earlier attempt got a busy line. | PASS | 2b51c88a-d376-4356-b74d-b6e9924884d3 | 0.0 | 14.81 |
 | 12 Unknown PNR | SB0000, Sharma | 404. Asks again. Never invents a flight. |  | NOT RUN |  |  |  |
 | 13 Tool error | Wrong key in api_token (401), or pack not open (503) | Says the failure line. Offers a human. Invents nothing. |  | NOT RUN |  |  |  |
 | 14 Slow tool | No slow trigger in this pack | Says the pre-call line. If no answer, apologises and offers a human. Mark NOT RUN if it cannot be triggered. |  | NOT RUN |  |  |  |

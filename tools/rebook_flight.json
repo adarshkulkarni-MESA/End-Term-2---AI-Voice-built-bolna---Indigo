@@ -1,6 +1,6 @@
 {
  "name": "rebook_flight",
- "description": "Call ONLY if your previous message asked 'Shall I book it, yes or no?' and the caller's latest reply is a clear yes. Choosing an option is not a yes. One write per call.",
+ "description": "Before this: ask the seat preference once, THEN ask 'Shall I book it, yes or no?'. Call ONLY if your previous message was that yes or no question and the caller's latest reply is a clear yes. Choosing an option is not a yes. One write per call.",
  "pre_call_message": {
   "en": "One moment while I book that flight.",
   "hi": "एक moment, मैं वह flight book कर रही हूँ।"
