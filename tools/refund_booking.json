@@ -1,6 +1,6 @@
 {
  "name": "refund_booking",
- "description": "Only after all flights are declined and a clear yes to refund. One write per call.",
+ "description": "Call only after the caller asked for a refund or declined all flights, AND said a clear yes to 'Shall I raise a full refund, yes or no?'. One write per call.",
  "pre_call_message": {
   "en": "One moment while I raise your refund.",
   "hi": "एक moment, मैं आपका refund raise कर रही हूँ।"

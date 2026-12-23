@@ -1,6 +1,6 @@
 {
  "name": "get_alternative_flights",
- "description": "Only after get_booking shows cancelled.",
+ "description": "Only after get_booking shows cancelled. Do not call if the caller has asked for a refund.",
  "pre_call_message": {
   "en": "Let me look for other flights.",
   "hi": "मैं दूसरी flights देखती हूँ।"
