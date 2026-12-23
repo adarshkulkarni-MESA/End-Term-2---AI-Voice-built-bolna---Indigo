@@ -1,0 +1,2 @@
+en: Hello, this is Asha, IndiGo's virtual assistant, calling about an update to your booking. We can speak in English or Hindi. May I have your PNR and last name?
+hi: नमस्ते, मैं IndiGo की virtual assistant आशा बोल रही हूँ, आपकी booking के एक update के बारे में। हम Hindi या English में बात कर सकते हैं। क्या आप अपना PNR और last name बताएँगे?

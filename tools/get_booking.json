@@ -1,0 +1,36 @@
+{
+ "name": "get_booking",
+ "description": "Verify caller. Call first, once you have PNR and last name.",
+ "pre_call_message": {
+  "en": "One moment while I check your booking.",
+  "hi": "एक moment, मैं आपकी booking check कर रही हूँ।"
+ },
+ "parameters": {
+  "type": "object",
+  "properties": {
+   "pnr": {
+    "type": "string",
+    "description": "6 characters in English capitals and digits, no spaces."
+   },
+   "last_name": {
+    "type": "string",
+    "description": "In English letters."
+   }
+  },
+  "required": [
+   "pnr",
+   "last_name"
+  ]
+ },
+ "key": "custom_task",
+ "value": {
+  "method": "GET",
+  "param": {
+   "pnr": "%(pnr)s",
+   "last_name": "%(last_name)s"
+  },
+  "url": "https://api-production-ace1b4c4.up.railway.app/v1/airline/bookings",
+  "api_token": "Bearer <SANDBOX_KEY>",
+  "headers": {}
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "name": "transfer_call_human",
+ "key": "transfer_call",
+ "description": "Transfer when the caller asks for a person, verification fails twice, or the caller accepts a colleague.",
+ "pre_call_message": {
+  "en": "I'm connecting you to a colleague now.",
+  "hi": "मैं आपको अभी एक colleague से जोड़ रही हूँ।"
+ },
+ "parameters": {
+  "type": "object",
+  "properties": {
+   "call_sid": {
+    "type": "string",
+    "description": "unique call id"
+   }
+  },
+  "required": [
+   "call_sid"
+  ]
+ },
+ "value": {
+  "method": "POST",
+  "url": null,
+  "api_token": null,
+  "param": "{\"call_transfer_number\": \"<TRANSFER_NUMBER>\", \"call_sid\": \"%(call_sid)s\"}"
+ }
+}

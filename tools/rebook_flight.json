@@ -1,0 +1,36 @@
+{
+ "name": "rebook_flight",
+ "description": "Only after read-back and a clear yes. One write per call.",
+ "pre_call_message": {
+  "en": "One moment while I book that flight.",
+  "hi": "एक moment, मैं वह flight book कर रही हूँ।"
+ },
+ "parameters": {
+  "type": "object",
+  "properties": {
+   "pnr": {
+    "type": "string",
+    "description": "6 characters in English capitals and digits, no spaces."
+   },
+   "option_id": {
+    "type": "string",
+    "description": "Confirmed option from the latest results, e.g. OPT-1."
+   }
+  },
+  "required": [
+   "pnr",
+   "option_id"
+  ]
+ },
+ "key": "custom_task",
+ "value": {
+  "method": "POST",
+  "param": {
+   "pnr": "%(pnr)s",
+   "option_id": "%(option_id)s"
+  },
+  "url": "https://api-production-ace1b4c4.up.railway.app/v1/airline/rebook",
+  "api_token": "Bearer <SANDBOX_KEY>",
+  "headers": {}
+ }
+}
