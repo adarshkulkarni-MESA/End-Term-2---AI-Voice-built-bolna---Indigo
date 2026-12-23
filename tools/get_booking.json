@@ -10,7 +10,7 @@
   "properties": {
    "pnr": {
     "type": "string",
-    "description": "6 characters in English capitals and digits, no spaces."
+    "description": "Exactly 6 characters, English capitals and digits, no spaces."
    },
    "last_name": {
     "type": "string",
