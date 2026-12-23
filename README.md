@@ -24,3 +24,8 @@ gpt-5.4-mini is used instead of gpt-4.1-mini because Bolna's docs say gpt-4.1-mi
 ## Known limits
 - "Only one write per call" is enforced by the prompt, not by the server.
 - Email notification: not built (no notify endpoint in the problem pack).
+
+## Links
+- Bolna agent ID: `6e1eaf84-5503-4166-907c-17fb9249c132`
+- Pitch deck: https://gamma.app/docs/6vkbh7c8poces6q
+- One-page note: `one_page_note.md`
