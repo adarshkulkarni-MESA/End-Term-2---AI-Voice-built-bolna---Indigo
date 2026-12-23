@@ -25,7 +25,8 @@ gpt-5.4-mini is used instead of gpt-4.1-mini because Bolna's docs say gpt-4.1-mi
 - Reads the PNR back before lookup; a PNR is always six characters.
 - Asks window, middle or aisle and front or back, with a recommendation. The seat is assigned by the system and is not promised.
 - Stays in the chosen language until the caller asks to change.
-- Web calls cannot transfer to a person; phone calls can.
+- After two unheard PNR attempts the agent offers typing it on the demo page or a colleague, and waits for the answer.
+- Web calls cannot transfer to a person; phone calls can. The agent says what to do before transferring.
 
 ## Known limits
 - "Only one write per call" is enforced by the prompt, not by the server.

@@ -1,10 +1,10 @@
 {
  "name": "transfer_call_human",
  "key": "transfer_call",
- "description": "Transfer when the caller asks for a person, verification fails twice (always transfer, do not just hang up), or the caller accepts a colleague.",
+ "description": "Transfer only when the caller clearly asks for a person or accepts your offer of a colleague. Never transfer without their answer.",
  "pre_call_message": {
-  "en": "I'm connecting you to a colleague now.",
-  "hi": "मैं आपको अभी एक colleague से जोड़ रही हूँ।"
+  "en": "I'm connecting you to a colleague now. If the call does not connect, please contact IndiGo on the official app or website. Thank you, have a good day!",
+  "hi": "मैं आपको अभी colleague से जोड़ रही हूँ। अगर call connect न हो, तो कृपया IndiGo की official app या website से संपर्क करें। धन्यवाद, आपका दिन शुभ हो!"
  },
  "parameters": {
   "type": "object",
