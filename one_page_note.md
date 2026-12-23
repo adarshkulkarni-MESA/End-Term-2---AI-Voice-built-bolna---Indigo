@@ -1,17 +1,17 @@
 # One-page note: IndiGo rebooking voice agent
 
-## Latency (measured from Bolna call records, 18 turns, 23 Dec 2026)
+## Latency (measured from Bolna call records, 44 turns, 23 Dec 2026)
 | Measure | Median | Worst |
 |---|---|---|
-| Model first token + voice first audio, per turn | 0.53 s | 1.35 s |
+| Model first token + voice first audio, per turn | 0.49 s | 1.35 s |
 
 This excludes the wait to detect that the caller stopped speaking (set to 0.4 s) and network time.
 
 ## Cost per call
 | Item | Value |
 |---|---|
-| Measured, 3 web calls, no telephony | about 3.3 US cents per minute; 4.7 cents average per call |
-| 3-minute phone call including telephony | about Rs 12 (estimate, Rs 90 per US dollar) |
+| 2 phone calls of about 3 minutes, total charged by Bolna (measured) | 21 US cents each, about Rs 19 (Rs 90 per US dollar is an estimate) |
+| 3 web calls, no telephony (measured) | 2.75 to 6.78 US cents each |
 
 ## Business case (estimates)
 | Assumption | Value |
@@ -20,8 +20,8 @@ This excludes the wait to detect that the caller stopped speaking (set to 0.4 s)
 | Human-handled call | Rs 60 (low end of vendor figures of Rs 40 to 150) |
 | AI calls handed to a human | 20% |
 | All human | Rs 6.0 lakh a month |
-| AI first | Rs 2.4 lakh a month |
-| Saving | Rs 3.6 lakh a month |
+| AI first (Rs 19 a call, plus 20% to a human) | Rs 3.1 lakh a month |
+| Saving | Rs 2.9 lakh a month |
 | Payback on a Rs 5 lakh setup | under 2 months |
 
 ## Sources
