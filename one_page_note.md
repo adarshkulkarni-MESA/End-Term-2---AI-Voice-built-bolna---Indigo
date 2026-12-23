@@ -1,6 +1,6 @@
 # One-page note: IndiGo rebooking voice agent
 
-## Latency (measured from Bolna call records, 119 turns, 23 Dec 2026)
+## Latency (measured from Bolna call records, 130 turns, 23 Dec 2026)
 | Measure | Median | Worst |
 |---|---|---|
 | Model first token + voice first audio, per turn | 0.49 s | 2.34 s |
