@@ -1,6 +1,6 @@
 {
  "name": "get_booking",
- "description": "Verify caller. Call first, once you have PNR and last name.",
+ "description": "Verify caller. Call only after you read the PNR back and the caller confirmed it, and you have the last name.",
  "pre_call_message": {
   "en": "One moment while I check your booking.",
   "hi": "एक moment, मैं आपकी booking check कर रही हूँ।"
